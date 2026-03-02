@@ -1,0 +1,8 @@
+services:
+  bot:
+    build: .
+    container_name: yt-vantage-bot
+    command: watchfiles --filter python "python bot.py" .
+    volumes:
+      - .:/app
+    restart: unless-stopped
